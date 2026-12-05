@@ -10,21 +10,6 @@
 # official website, and check the deadline: the portal gives only a date, so the
 # deadline is set to 23:59 AoE (Anywhere on Earth). Fix the time and time zone if needed.
 
-- title: DACH-CSS 2027 Conference
-  year: 2027
-  type: Conference
-  submission_type: Paper
-  deadline: '2026-12-04 23:59:59'
-  timezone: AoE
-  place: Cologne, Germany
-  field:
-  - Natural Language Processing
-  link: https://www.aclweb.org/portal/content/call-abstracts-dach-css-2027-conference
-  source: ACL member portal
-  source_link: https://www.aclweb.org/portal/content/call-abstracts-dach-css-2027-conference
-  found: '2026-11-15'
-  start: '2027-04-22'
-  end: '2027-04-23'
 - title: PART Shared Task on Parameterized Argumentative Reasoning at EACL2027
   year: 2027
   type: Workshop
@@ -85,6 +70,66 @@
   found: '2026-11-17'
   start: '2027-03-09'
   end: '2027-03-14'
+- title: The 7th International FrameNet Workshop
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2026-12-15 23:59:59'
+  timezone: AoE
+  place: Athens, Greece
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/7th-international-framenet-workshop
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/7th-international-framenet-workshop
+  found: '2026-12-05'
+  start: '2027-03-13'
+  end: '2027-03-13'
+- title: 8th Workshop on African Natural Language Processing (AfricaNLP 2027) at EACL 2027
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2026-12-15 23:59:59'
+  timezone: AoE
+  place: Athens
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/8th-workshop-african-natural-language-processing-africanlp-2027-eacl-2027
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/8th-workshop-african-natural-language-processing-africanlp-2027-eacl-2027
+  found: '2026-12-05'
+  start: '2027-03-09'
+  end: '2027-03-09'
+- title: 14th Workshop on Argument Mining and Reasoning
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2026-12-15 23:59:59'
+  timezone: AoE
+  place: Athens, Greece
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/2nd-cfp-14th-workshop-argument-mining-and-reasoning
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/2nd-cfp-14th-workshop-argument-mining-and-reasoning
+  found: '2026-12-05'
+  start: '2027-03-14'
+  end: '2027-03-14'
+- title: Shared Tasks on Disinformation and Persuasion co-located with EACL 2027 at SlavicNLP Workshop
+  year: 2027
+  type: Workshop
+  submission_type: Shared task participation
+  deadline: '2026-12-18 23:59:59'
+  timezone: AoE
+  place: Athens, Greece
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/shared-tasks-disinformation-and-persuasion-co-located-eacl-2027-slavicnlp-workshop
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/shared-tasks-disinformation-and-persuasion-co-located-eacl-2027-slavicnlp-workshop
+  found: '2026-12-05'
+  start: '2027-03-14'
+  end: '2027-03-14'
 - title: The 1st Multidisciplinary Workshop on NLP for Democracies (MultiDems)
   year: 2027
   type: Workshop
@@ -114,6 +159,21 @@
   source_link: https://www.aclweb.org/portal/content/first-call-papers-trustnlp-2027-coling-2027
   found: '2026-11-15'
   start: '2027-05-13'
+  end: '2027-05-14'
+- title: Seventh Workshop on Trustworthy Natural Language Processing
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2027-01-05 23:59:59'
+  timezone: AoE
+  place: Macau, China
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/seventh-workshop-trustworthy-natural-language-processing
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/seventh-workshop-trustworthy-natural-language-processing
+  found: '2026-12-05'
+  start: '2027-05-09'
   end: '2027-05-14'
 - title: SlavicNLP Workshop 2027 co-located with EACL, Athens
   year: 2027
@@ -175,6 +235,21 @@
   found: '2026-11-15'
   start: '2027-03-04'
   end: '2027-03-04'
+- title: 3rd Workshop on Ecology, Environment, and Natural Language Processing
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2027-01-12 23:59:59'
+  timezone: AoE
+  place: Macau, China
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/3rd-workshop-ecology-environment-and-natural-language-processing
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/3rd-workshop-ecology-environment-and-natural-language-processing
+  found: '2026-12-05'
+  start: '2027-05-13'
+  end: '2027-05-13'
 - title: 26th Nordic Conference on Computational Linguistics, Copenhagen, May 25–28, 2027
   year: 2027
   type: Conference
@@ -190,6 +265,21 @@
   found: '2026-11-15'
   start: '2027-05-25'
   end: '2027-05-28'
+- title: 16th Workshop on Computational Approaches to Subjectivity, Sentiment & Social Media Analysis
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2027-01-19 23:59:59'
+  timezone: AoE
+  place: Macau, China
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/16th-workshop-computational-approaches-subjectivity-sentiment-social-media-analysis
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/16th-workshop-computational-approaches-subjectivity-sentiment-social-media-analysis
+  found: '2026-12-05'
+  start: '2027-05-09'
+  end: '2027-05-09'
 - title: The 10th International Conference on Historical Cryptology
   year: 2027
   type: Conference
@@ -235,6 +325,21 @@
   found: '2026-11-15'
   start: '2027-06-21'
   end: '2027-06-21'
+- title: 1st Speech and Language Technologies Evaluation Workshop (SLT-Eval 2027) @ COLING 2027
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2027-01-22 23:59:59'
+  timezone: AoE
+  place: Macau, China
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/1st-speech-and-language-technologies-evaluation-workshop-0
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/1st-speech-and-language-technologies-evaluation-workshop-0
+  found: '2026-12-05'
+  start: '2027-05-14'
+  end: '2027-05-14'
 - title: LangCode 2027 Shared Task 2, Adversarial Prompt Detection @ NAACL 2027
   year: 2027
   type: Workshop
@@ -263,6 +368,21 @@
   source: ACL member portal
   source_link: https://www.aclweb.org/portal/content/banglaknight-shared-task-adversarial-bangla-prompt-classification-blp-2027-naacl-2027-call
   found: '2026-11-15'
+  start: '2027-06-01'
+  end: '2027-06-05'
+- title: LangCode 2027 Shared Tasks on Multilingual Code Generation and Adversarial Prompt Detection @ NAACL 2027
+  year: 2027
+  type: Workshop
+  submission_type: Shared task participation
+  deadline: '2027-01-24 23:59:59'
+  timezone: AoE
+  place: San Francisco, United States
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/call-participation-langcode-2027-shared-tasks-multilingual-code-generation-and-adversarial
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/call-participation-langcode-2027-shared-tasks-multilingual-code-generation-and-adversarial
+  found: '2026-12-05'
   start: '2027-06-01'
   end: '2027-06-05'
 - title: 'SemEval-2027 Task 6: MMCultureQA'
@@ -295,6 +415,36 @@
   found: '2026-11-15'
   start: '2027-06-01'
   end: '2027-06-05'
+- title: The First Workshop on What LLMs Can(not) Do
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2027-02-15 23:59:59'
+  timezone: AoE
+  place: Macau, China
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/first-workshop-what-llms-cannot-do
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/first-workshop-what-llms-cannot-do
+  found: '2026-12-05'
+  start: '2027-05-13'
+  end: '2027-05-13'
+- title: Third Workshop on Ancient Language Processing
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2027-04-01 23:59:59'
+  timezone: AoE
+  place: Kyoto, Japan
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/third-workshop-ancient-language-processing
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/third-workshop-ancient-language-processing
+  found: '2026-12-05'
+  start: '2027-08-17'
+  end: '2027-08-17'
 - title: SyntaxFest 2027
   year: 2027
   type: Conference
